@@ -22,7 +22,8 @@ jobs:
       packages: write
 
     env:
-      IMAGE: ghcr.io/${{ github.repository }}
+      # ghcr.io requires a lowercase repository name.
+      IMAGE: ghcr.io/moods445/horizon
 
     steps:
       - name: Sync fork with upstream
